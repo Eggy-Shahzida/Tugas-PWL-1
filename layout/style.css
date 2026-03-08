@@ -1,0 +1,14 @@
+:root {
+  --primary-color: #4e6683;
+  --secondary-color: #6c757d;
+  --background-color: #f8f9fa;
+  --text-color: #212529;
+}
+
+.navbar-custom {
+  background-color: var(--primary-color);
+}
+
+.navbar-custom .navbar-brand {
+  color: var(--background-color);
+}
